@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711">
+<meta name="robots" content="noindex,nofollow">
+<title>Rapabi Digital — Client Brief Builder</title>
+<style>
+:root{color-scheme:dark;--bg:#090711;--panel:#151221;--line:#ffffff20;--text:#f7f3ff;--muted:#aaa1ba;--purple:#a77aff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#311c4c66,transparent 44%),var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}.wrap{max-width:880px;margin:auto;padding:20px 13px 46px}.head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:20px}.brand{font-weight:850;letter-spacing:1px}.mark{display:inline-grid;place-items:center;width:36px;height:36px;margin-right:8px;border-radius:10px;background:linear-gradient(140deg,#c4a0ff,#7541c7);color:#140d20;font-size:21px;vertical-align:middle}.links{display:flex;gap:7px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:9px;padding:10px 13px;background:#211a31;color:var(--text);font-weight:650;font-size:12px;cursor:pointer;text-decoration:none}.primary{background:linear-gradient(110deg,#c3a0ff,#9562e8);color:#150d21;border:0}.muted,.hint{color:var(--muted)}h1{font-size:clamp(24px,5vw,34px);margin:0 0 5px}.panel{background:#151221ed;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:grid;gap:5px}.full{grid-column:1/-1}label{font-size:11px;color:#d3c8e4}input,textarea,select{width:100%;background:#0c0a13;border:1px solid var(--line);border-radius:8px;padding:11px;color:var(--text);font:inherit;min-width:0}textarea{min-height:82px;resize:vertical}.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.check{display:flex;gap:8px;align-items:flex-start;background:#0c0a13;border:1px solid var(--line);padding:10px;border-radius:8px}.check input{width:auto;margin-top:3px}.notice{border:1px solid #d2a85b55;background:#3a2b173d;color:#e8d4ad;border-radius:10px;padding:12px;font-size:12px}.output{white-space:pre-wrap;background:#0c0a13;border:1px solid var(--line);padding:13px;border-radius:9px;min-height:150px;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.small{font-size:11px}.foot{text-align:center;color:#766d86;font-size:10px;margin-top:22px}
+@media(max-width:580px){.grid,.checks{grid-template-columns:1fr}.full{grid-column:auto}.wrap{padding:15px 10px 38px}}
+@media print{body{background:white;color:#111}.panel{background:white;border:1px solid #bbb;break-inside:avoid}.muted,label,.hint{color:#555}.notice,.actions,.links,.foot{display:none!important}input,textarea,select{background:white;color:#111;border:1px solid #bbb}.output{background:white;color:#111}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="head"><div><div class="brand"><span class="mark">R</span>RAPABI DIGITAL</div><div class="hint small">INTERNAL TOOL · CLIENT DISCOVERY</div></div><nav class="links"><a class="btn" href="./client-tracker.html">Client tracker</a><a class="btn" href="./quote-calculator.html">Quote calculator</a></nav></header>
+<h1>Turn an enquiry into a clear brief.</h1><p class="muted">Capture only what is needed to understand a project, then copy or print a tidy brief for your records.</p>
+<div class="notice"><strong>Privacy:</strong> This page does not send or save information online. Copy or print the brief before leaving. Do not enter passwords, ID numbers, banking details, private customer data or anything unnecessary. Ask the client to share only assets they own or are authorised to use.</div>
+<section class="panel"><h2>1. Business and contact</h2><div class="grid">
+<div class="field"><label for="business">Business / public brand name</label><input id="business" placeholder="Business name"></div>
+<div class="field"><label for="contact">Main contact person</label><input id="contact" placeholder="Contact name"></div>
+<div class="field"><label for="email">Business email (optional)</label><input id="email" type="email" placeholder="name@business.co.za"></div>
+<div class="field"><label for="phone">Preferred contact number (optional)</label><input id="phone" type="tel" placeholder="Client-provided number"></div>
+<div class="field full"><label for="links">Website / public social links</label><textarea id="links" placeholder="Paste public links only"></textarea></div>
+<div class="field full"><label for="offer">What does the business sell or provide?</label><textarea id="offer" placeholder="Short description of products or services"></textarea></div>
+</div></section>
+<section class="panel"><h2>2. Requested service</h2><div class="checks">
+<label class="check"><input type="checkbox" name="service" value="Website design"> Website design</label>
+<label class="check"><input type="checkbox" name="service" value="Graphic design"> Graphic design</label>
+<label class="check"><input type="checkbox" name="service" value="Social media content"> Social media content</label>
+<label class="check"><input type="checkbox" name="service" value="Short-form video editing"> Short-form video editing</label>
+<label class="check"><input type="checkbox" name="service" value="Not sure yet"> Not sure yet</label>
+</div><div class="grid" style="margin-top:12px">
+<div class="field"><label for="goal">Main goal</label><textarea id="goal" placeholder="What should this project help the business achieve?"></textarea></div>
+<div class="field"><label for="audience">Intended audience</label><textarea id="audience" placeholder="Who should this work speak to?"></textarea></div>
+<div class="field full"><label for="deliverables">Exact deliverables and quantities</label><textarea id="deliverables" placeholder="For example: one landing page, five social posts, one 30-second edit"></textarea></div>
+<div class="field"><label for="deadline">Requested deadline</label><input id="deadline" type="date"></div>
+<div class="field"><label for="reason">Deadline context (optional)</label><input id="reason" placeholder="Launch, event, campaign, etc."></div>
+</div></section>
+<section class="panel"><h2>3. Brand, content and permissions</h2><div class="grid">
+<div class="field"><label for="style">Style / references</label><textarea id="style" placeholder="Describe preferred look, examples or public reference links"></textarea></div>
+<div class="field"><label for="brand">Brand details</label><textarea id="brand" placeholder="Colours, fonts, logo and existing brand guidelines"></textarea></div>
+<div class="field full"><label for="copy">Approved wording, prices and contact details to display</label><textarea id="copy" placeholder="Client must confirm spelling, prices and contact details before production"></textarea></div>
+</div><div class="checks" style="margin-top:12px">
+<label class="check"><input type="checkbox" id="logoPermission"> Client confirms permission to use supplied logo / brand assets</label>
+<label class="check"><input type="checkbox" id="mediaPermission"> Client confirms permission to use supplied photos, video, fonts and music</label>
+<label class="check"><input type="checkbox" id="peoplePermission"> Any identifiable people have appropriate permission for promotional use</label>
+</div></section>
+<section class="panel"><h2>4. Scope and approval</h2><div class="grid">
+<div class="field"><label for="approver">Who gives final approval?</label><input id="approver" placeholder="Name / role"></div>
+<div class="field"><label for="channel">Preferred contact method</label><select id="channel"><option value="">Choose one</option><option>WhatsApp</option><option>Email</option><option>Other agreed method</option></select></div>
+<div class="field"><label for="budget">Client's stated budget (optional)</label><input id="budget" placeholder="Optional — client supplied"></div>
+<div class="field"><label for="timing">Timing expectations</label><input id="timing" placeholder="e.g. 5 working days after approval"></div>
+<div class="field full"><label for="notes">Other requirements / questions to resolve</label><textarea id="notes" placeholder="Dependencies, missing content, accessibility, hosting, file formats, etc."></textarea></div>
+</div></section>
+<section class="panel"><h2>Generated project brief</h2><div id="preview" class="output" aria-live="polite"></div><div class="actions"><button class="btn primary" id="copy" type="button">Copy brief</button><button class="btn" id="print" type="button">Print / Save PDF</button><button class="btn" id="clear" type="button">Clear form</button></div><p class="hint small">Review the brief with the client. It is discovery notes only—not a contract, quotation, consent form or proof of payment.</p></section>
+<p class="foot">Rapabi Digital · Internal client discovery tool · No online storage or transmission</p>
+</main>
+<script>
+(()=>{const $=id=>document.getElementById(id);const fields=['business','contact','email','phone','links','offer','goal','audience','deliverables','deadline','reason','style','brand','copy','approver','channel','budget','timing','notes'];const label={business:'Business / brand',contact:'Main contact',email:'Business email',phone:'Contact number',links:'Public links',offer:'Business offering',goal:'Project goal',audience:'Intended audience',deliverables:'Deliverables',deadline:'Requested deadline',reason:'Deadline context',style:'Style / references',brand:'Brand details',copy:'Approved wording and details',approver:'Final approver',channel:'Preferred contact method',budget:'Stated budget',timing:'Timing expectations',notes:'Other requirements'};function selected(){return [...document.querySelectorAll('input[name="service"]:checked')].map(x=>x.value)}function build(){const lines=['RAPABI DIGITAL — PROJECT DISCOVERY BRIEF','',...fields.map(id=>label[id]+': '+($(id).value.trim()||'Not provided')),'','Requested service(s): '+(selected().join(', ')||'Not selected'),'','ASSET / PERMISSION CHECKS','Logo / brand assets: '+($('logoPermission').checked?'Client confirms permission':'Not confirmed'),'Photos, video, fonts and music: '+($('mediaPermission').checked?'Client confirms permission':'Not confirmed'),'Identifiable people: '+($('peoplePermission').checked?'Appropriate permission confirmed':'Not confirmed'),'','NEXT STEP','Review missing information, confirm scope and permissions, then prepare a separate written quotation. Do not begin work until scope and payment arrangements are agreed in writing.'];$('preview').textContent=lines.join('\n');$('preview').dataset.copy=lines.join('\n')}document.querySelectorAll('input,textarea,select').forEach(el=>el.addEventListener('input',build));document.querySelectorAll('input[type="checkbox"]').forEach(el=>el.addEventListener('change',build));$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('preview').dataset.copy);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy brief',1600)}catch(e){alert('Copy is unavailable here. Select the brief text and copy it manually.')}};$('print').onclick=()=>window.print();$('clear').onclick=()=>{if(!confirm('Clear this brief?'))return;document.querySelectorAll('input,textarea,select').forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});build()};build()})();
+</script></body></html>
