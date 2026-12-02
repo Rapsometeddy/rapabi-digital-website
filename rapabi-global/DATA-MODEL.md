@@ -38,3 +38,14 @@ The prototype uses three browser-local collections. Suggested production schema 
 - Secure server-side database, authentication, backups and access controls.
 
 Never store identity documents, bank credentials, passwords or unnecessary sensitive personal information in this prototype.
+
+
+## existing_business_opportunities (browser-local prototype)
+- id (UUID)
+- name, country, offer, public_url
+- earning_model: referral commission / introducer fee / sales commission / coordination margin / lead-generation fee / marketplace commission
+- demand_score (0–5), provider_readiness_score (0–5), commission_potential_score (0–5)
+- repeat_business_score (0–5), delivery_simplicity_score (0–5), risk_safety_score (0–5)
+- total_score (0–30), research_status, public_evidence_notes
+
+The score is deliberately manual and explainable. Unknown information should score zero. It does not verify demand, provider legitimacy, legal compliance or likely income. Prioritise established businesses that already fulfil the offer and have existing customers; Rapabi should not take on fulfilment obligations unless separately agreed and properly assessed.
