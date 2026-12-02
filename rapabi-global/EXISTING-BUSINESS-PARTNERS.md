@@ -66,3 +66,55 @@ The strongest fit is a referral/introducer programme where the existing provider
 ## Current status
 
 Research only. No registrations, referrals, outreach, payments, contracts, publishing or deployment have occurred.
+
+
+---
+
+## Additional candidates found — 2 December 2026
+
+These are additional established-provider referral options. They remain research-only; minimum-age and contracting eligibility must be confirmed before any participation.
+
+### 5. Site Essence — South African connectivity and business services
+- Programme: https://siteessence.co.za/affiliates/
+- Current public page says the Affiliate Programme is free to join, with no monthly fee or minimum targets.
+- Offers referrals for business email, hosting, VoIP, premium websites, fibre and LTE.
+- Published examples: business email/hosting R50 once-off + 12% monthly after the customer's first two free months; VoIP R50 once-off + 10% monthly; premium website R500 once-off + 15% monthly; fibre R250 once-off; LTE R150 once-off.
+- Provider says it handles sales, billing and support; commission is released after the customer remains active for 30 days. Payout minimum/threshold is shown in the dashboard/FAQ and should be confirmed before relying on it.
+- Best fit: Connect for local businesses needing email, hosting or business phone services.
+- Important correction: the earlier research note excluded Site Essence because its reseller plan costs R250/month. That is a separate reseller model. The affiliate programme is a distinct free-to-join referral option and should not be confused with reseller participation.
+- Age eligibility not stated on the page reviewed; do not register until confirmed with appropriate adult guidance.
+- Evidence: official affiliate page, checked 2 Dec 2026.
+
+### 6. Noiz — hosting referrals
+- Programme: https://www.noiz.co.za/affiliate
+- Published commission: 10% recurring on qualifying Legacy and Premium shared hosting payments for as long as the referred client keeps paying.
+- Commission is held for 60 days per payment; minimum payout R250, requested monthly. Refunds/reversals can remove commission.
+- Referred client signs up and pays Noiz directly; Noiz provides support. Domain names, add-ons, servers, quoted work, management services, agency-rate hosting and reseller plans do not qualify.
+- Best fit: Connect for a business already choosing web hosting.
+- Conditions: the page says an account is needed; it does not clearly state age eligibility in the section reviewed. Do not buy a plan or open paid services just to qualify. Confirm free account eligibility and minimum age first.
+- Evidence: official affiliate page, checked 2 Dec 2026.
+
+### 7. Fintura — software for South African accounting practices
+- Programme: https://www.fintura.io/partners
+- Published commission: 20% of a referred practice's subscription for up to 12 months, paid monthly within 30 days after month-end; commission starts after first payment clears.
+- Fintura says it handles demos, sales and onboarding.
+- Best fit: Connect, but only where there is a legitimate existing relationship with accounting practices and the practice actually needs this software.
+- Caution: this is a specialist B2B audience; do not treat the advertised calculator examples as expected earnings. The programme requires an application and signed partner agreement. Age eligibility not stated in reviewed page; no application or agreement without appropriate adult guidance.
+- Evidence: official partner page, checked 2 Dec 2026.
+
+## Updated research priorities
+
+1. Euphoria Telecom — simple fixed referral payment and provider-led sales.
+2. Site Essence Affiliate — multiple business services and recurring commission; ensure it is the affiliate programme, not the paid reseller programme.
+3. Noiz — 10% recurring hosting commission, but account eligibility and payout details need checking.
+4. Kaymerc X — 10% published baseline, but verify the scope and agreement.
+5. Fintura — 20% recurring for a narrow professional audience; application/agreement required.
+6. SIMcloud — existing-customer condition and R1,000 payout minimum make it less accessible.
+7. CVO Atlas — explicitly 18+; future-only, not eligible for under-18 participation.
+
+Hostking's public search result also advertises 20% recurring hosting referrals and no cost to join, but its site blocked detailed verification during this review. Keep as an unverified lead, not a priority, until its current official terms and eligibility are checked.
+
+## Important participation safeguard
+
+Because this workspace is being prepared for a young user, research and planning can continue, but do not submit affiliate applications, open financial/payment accounts, accept binding terms, share banking/tax identity details, or make commercial commitments. For any future programme, have a parent/guardian review its minimum-age rules, legal terms and payment requirements. Never falsify age or use someone else's identity.
+
