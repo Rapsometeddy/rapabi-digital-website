@@ -118,3 +118,47 @@ Hostking's public search result also advertises 20% recurring hosting referrals 
 
 Because this workspace is being prepared for a young user, research and planning can continue, but do not submit affiliate applications, open financial/payment accounts, accept binding terms, share banking/tax identity details, or make commercial commitments. For any future programme, have a parent/guardian review its minimum-age rules, legal terms and payment requirements. Never falsify age or use someone else's identity.
 
+
+
+---
+
+## Practical prioritisation scorecard — refreshed 2 December 2026
+
+This scorecard ranks research suitability for a low-cost connector model, not expected earnings and not permission to participate. Scores are qualitative out of 5. They do not include an age-eligibility score as a substitute for checking the provider's rules: where age/contract eligibility is not explicit, it remains **unknown** and must be confirmed by a parent/guardian before any future action.
+
+| Provider | Customer need / demand fit | Provider fulfils and supports? | Published reward clarity | Rapabi effort | Research priority |
+|---|---:|---:|---:|---:|---|
+| Euphoria Telecom | 4/5 — business phone systems are a clear business need, but only suitable where a company has a real telephony problem | 5/5 — provider says its team handles the sale | 5/5 — R85 per qualifying extension; paid after 3 months in good standing | 3/5 — identify businesses with multiple users/extensions and a genuine need | **1 — strongest simple introducer model** |
+| Site Essence Affiliate | 4/5 — several practical business services in one programme; published prices/rates help explain offers | 5/5 — provider says it handles sale, billing and support | 3/5 — rates are published, but legal terms say final rates/payment schedule are communicated to approved affiliates | 3/5 — match the exact service needed; fibre coverage varies by address | **2 — broadest service range, terms need written confirmation** |
+| Noiz | 3/5 — hosting is relevant only to businesses that need a website or are actively choosing hosting | 5/5 — customer pays Noiz directly and Noiz supports them | 5/5 — 10% recurring, 60-day hold, R250 payout threshold | 3/5 — find businesses with a real hosting decision, not merely a website | **3 — clearest recurring hosting terms** |
+| Kaymerc X | 3/5 — broad specialist business services; demand must be validated case by case | 3/5 — verify who owns sales, delivery and ongoing support for each service | 4/5 — public commission tiers, but confirm attribution and written scope | 4/5 — harder to match complex advisory services accurately | **4 — only pursue a clearly matched service need** |
+| Fintura | 2/5 — narrow audience: accounting practices | 5/5 — provider says it handles demos, sales and onboarding | 4/5 — 20% for up to 12 months, subject to agreement and first cleared payment | 5/5 — requires credible access to accounting practices | **5 — specialist, not a general-market starting point** |
+| SIMcloud / FREEPAID | 3/5 — relevant to businesses with regular bulk airtime/data/SMS spend | 3/5 — confirm delivery/support responsibilities and qualifying turnover | 2/5 — 1% and R1,000 minimum payout; affiliate must already be a customer | 4/5 — existing-customer prerequisite makes it less accessible | **6 — low priority under a no-spend model** |
+| CVO Atlas | 3/5 — website/brand work can be a real need | 4/5 — verify delivery and client support in the written terms | 4/5 — public fixed reward, but varies by market/tier | 3/5 — requires a suitable international client | **Future-only: explicitly 18+; do not participate while underage** |
+
+### Why the market gap is worth testing — not assuming
+
+- The OECD's 2026 South Africa SME profile reports that 50% of MSMEs have internet access, 49% have a social-media presence and 32% have a website. This indicates an access/digital-presence gap, not confirmed purchase intent for any named supplier.
+- HostAfrica's June 2026 SMB Lab survey of 934 South African entrepreneurs reports that 42% use hosting for their own websites. This is useful directional evidence from a hosting provider's survey, not a representative national census.
+- The practical test is therefore not "sell hosting to every business". It is to identify a business that already has a specific problem — unreliable business calls, no professional email, no website hosting, or a connectivity gap — and only then check whether an existing provider is a suitable fit.
+
+### Current working recommendation
+
+1. Keep **Euphoria** as the clearest straightforward introduction model because its reward trigger and provider-led sales process are publicly described.
+2. Keep **Site Essence** as the broadest candidate, but treat the published commission rates as provisional until the approved-partner terms confirm them in writing.
+3. Keep **Noiz** as the clearest recurring hosting referral model; no purchase should be made just to qualify.
+4. Do not build a campaign around Fintura or Kaymerc X until a genuine, specific customer need and suitable provider scope are identified.
+5. Deprioritise SIMcloud while the existing-customer and payout-threshold conditions remain barriers.
+
+### Safe, no-contact demand validation
+
+For now, research only:
+- Define the business problem each service solves in plain language.
+- Use public company websites and public business information to understand which types of businesses might need the service.
+- Do not collect private personal contact details, upload prospect lists, or send messages.
+- Do not claim to represent a provider, quote prices as guaranteed, or promise commission.
+- Do not apply, register, open payment accounts, sign terms, share identity/banking/tax details, pay fees, or make commitments. Minimum age and contract eligibility are unknown for several programmes; any future eligibility check must be reviewed with a parent/guardian. Never bypass an age rule.
+
+### Research status
+
+No prospect has been contacted. No affiliate application, referral, agreement, payment, publication or deployment has been made. The operating branch remains separate from the Rapabi Digital main website.
