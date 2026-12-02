@@ -16,3 +16,11 @@
 .portfolio-card-copy h3{font:600 25px var(--display);margin:10px 0}
 .portfolio-card-copy p{font-size:12px;color:var(--muted);line-height:1.8;min-height:44px}
 @media(max-width:680px){.portfolio-grid{grid-template-columns:1fr}.portfolio-card-copy{padding:20px}.portfolio-card-copy h3{font-size:23px}}
+
+
+/* Custom visual hero artwork */
+.hero-art{height:auto;min-height:390px;align-self:center;display:flex;flex-direction:column;justify-content:center;gap:12px;transform:none!important}
+.hero-art>img{display:block;width:100%;max-width:590px;height:auto;aspect-ratio:900/760;object-fit:contain;border:1px solid #b98aff33;border-radius:22px;box-shadow:0 25px 85px #6e35c944}
+.hero-art-caption{font-size:9px;letter-spacing:2px;color:#a99abb;text-align:center}
+@media(max-width:900px){.hero-art{min-height:0}}
+@media(max-width:680px){.hero-art{height:auto;margin:28px auto 0;max-width:540px}.hero-art>img{border-radius:15px}.hero-art-caption{font-size:8px}}
